@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowDownRight, Sparkles, MapPin, Compass, ShieldCheck, Award } from 'lucide-react';
 import { motion } from 'motion/react';
+import { HeroParticles } from './HeroParticles';
 
 interface HeroProps {
   onOpenInquiry: () => void;
@@ -15,6 +16,9 @@ export const Hero: React.FC<HeroProps> = ({
 }) => {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-28 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden bg-[#080B0E]">
+      {/* Advanced Dual-Tone Gold & Silver 3D WebGL Particle System */}
+      <HeroParticles />
+
       {/* Background Ambient Glow & Atmospheric Overlay */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] sm:w-[800px] h-[500px] bg-[#D4AF37]/10 blur-[140px] rounded-full" />
