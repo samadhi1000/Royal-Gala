@@ -1,0 +1,6 @@
+{
+  "name": "Royal Gala - Sri Lanka Luxury Event Planner",
+  "description": "The premier luxury event planning and management platform in Sri Lanka, featuring interactive venue showcases, 3D floorplan estimators, budget calculators, and Gemini AI event advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
