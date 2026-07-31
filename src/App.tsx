@@ -10,6 +10,9 @@ import { Footer } from './components/Footer';
 import { InquiryModal } from './components/InquiryModal';
 import { BudgetCalculatorModal } from './components/BudgetCalculatorModal';
 import { GeminiConciergeModal } from './components/GeminiConciergeModal';
+import { WebGLCanvas } from './components/WebGLCanvas';
+import { CustomCursor } from './components/CustomCursor';
+import { ScrollProgress } from './components/ScrollProgress';
 
 export default function App() {
   const [isInquiryOpen, setIsInquiryOpen] = useState(false);
@@ -45,7 +48,16 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#080B0E] text-slate-100 flex flex-col font-sans selection:bg-[#D4AF37] selection:text-black">
+    <div className="min-h-screen bg-[#080B0E] text-slate-100 flex flex-col font-sans selection:bg-[#D4AF37] selection:text-black relative">
+      {/* 3D WebGL Background Canvas */}
+      <WebGLCanvas />
+
+      {/* Awwwards Luxury Custom Gold Cursor */}
+      <CustomCursor />
+
+      {/* Vertical Scroll Progress Bar & Indicators */}
+      <ScrollProgress />
+
       {/* Top Fixed Navigation */}
       <Navbar
         onOpenInquiry={() => handleOpenInquiry()}
