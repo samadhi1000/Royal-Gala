@@ -1,7 +1,8 @@
 import React from 'react';
-import { ArrowDownRight, Sparkles, MapPin, Compass, ShieldCheck, Award } from 'lucide-react';
+import { ArrowDownRight, Sparkles, MapPin, Compass, Award } from 'lucide-react';
 import { motion } from 'motion/react';
 import { HeroParticles } from './HeroParticles';
+import { HeroSearch } from './HeroSearch';
 
 interface HeroProps {
   onOpenInquiry: () => void;
@@ -63,11 +64,23 @@ export const Hero: React.FC<HeroProps> = ({
           Curating transcendent galas, royal Poruwa nuptials, and high-society gatherings across Colombo, Galle Fort, Tangalle & the Central Tea Highlands.
         </motion.p>
 
+        {/* Hero Search Bar */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.55 }}
+          className="mt-8 w-full px-2 sm:px-0"
+        >
+          <HeroSearch
+            onSearch={(q) => console.log('[HeroSearch] query:', q)}
+          />
+        </motion.div>
+
         {/* Hero CTAs */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.8, delay: 0.72 }}
           className="mt-10 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 w-full sm:w-auto"
         >
           <button
